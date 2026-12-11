@@ -6,11 +6,18 @@ using System.Threading.Tasks;
 
 namespace Konyvek
 {
+    public class KonyvLista
+    {
+        public List<Konyv> konyvek { get; set; }
+    }
+
     public class Kiado
     {
         public string nev { get; set; }
         public int kiadas_ev { get; set; }
         public string orszag { get; set; }
+
+        public Kiado() { }
 
         public Kiado(string nev, int kiadas_ev, string orszag)
         {
@@ -34,6 +41,8 @@ namespace Konyvek
         public string[] kategoriak { get; set; }
         public int ar { get; set; }
         public bool elkeszult { get; set; }
+
+        public Konyv() { }
 
         public Konyv(string cim, string[] szerzok, Kiado kiado, int oldalszam, string[] kategoriak, int ar, bool elkeszult)
         {

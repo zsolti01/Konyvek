@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:Konyvek"
         mc:Ignorable="d"
-        Title="Könyvek" Height="450" Width="800">
+        Title="Könyvek" Height="800" Width="800">
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="200"/>
@@ -14,6 +14,39 @@
         <DataGrid x:Name="dGrid" Grid.Column="1"/>
         <StackPanel>
             
+            <Label Content="Cím" />
+            <TextBox x:Name="cimTextBox" Text="Könyv Cím" Margin="5 5 5 15" />
+            
+            <Label Content="Szerző" />
+            <TextBox x:Name="szerzoTextBox" Text="Könyv Szerző" Margin="5 5 5 15" />
+
+            <Label Content="Kiadó" />
+
+            <Label Content="Kiadó neve" />
+            <TextBox x:Name="kiadoNevTextBox" Text="Könyv Kiadó neve" Margin="5 5 5 15" />
+            <Label Content="Kiadó kiadás éve" />
+            <TextBox x:Name="kiadoKiadaseveTextBox" Text="Könyv Kiadó kiadás éve" Margin="5 5 5 15" />
+            <Label Content="Kiadó országa" />
+            <TextBox x:Name="kiadoOrszagTextBox" Text="Könyv Kiadó országa" Margin="5 5 5 15" />
+
+            <Label Content="Oldalszám" />
+            <TextBox x:Name="oldalszamTextBox" Text="100" Margin="5 5 5 15" />
+
+            <Label Content="Kategóriák" />
+            <TextBox x:Name="kategoriakTextBox" Text="Könyv Kategóriák" Margin="5 5 5 15" />
+
+            <Label Content="Ár" />
+            <TextBox x:Name="arTextBox" Text="Könyv Ár" Margin="5 5 5 15" />
+
+            <ComboBox x:Name="elkeszultComboBox" Margin="5 5 5 15">
+                <ComboBoxItem Content="true"/>
+                <ComboBoxItem Content="false"/>
+            </ComboBox>
+
+            <Button x:Name="btn" Content="Hozzáadás" Height="30px" Width="110px"/>
+            <Button x:Name="btnUpdate" Content="Módosítás" Height="30px" Width="110px" Margin="20"/>
+            <Button x:Name="btnDel" Content="Törlés" Height="30px" Width="110px"/>
+            <Button x:Name="btnExit" Content="Kilépés" Height="30px" Width="110px" Click="btnExit_Click" Margin="20"/>
         </StackPanel>
     </Grid>
 </Window>
