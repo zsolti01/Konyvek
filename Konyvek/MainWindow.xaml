@@ -11,7 +11,7 @@
             <ColumnDefinition Width="200"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
-        <DataGrid x:Name="dGrid" Grid.Column="1" SelectionChanged="dGrid_SelectionChanged"/>
+        <DataGrid x:Name="dGrid" Grid.Column="1" SelectionChanged="dGrid_SelectionChanged" AutoGeneratingColumn="dGrid_AutoGeneratingColumn" CanUserAddRows="False"/>
         <StackPanel>
             
             <Label Content="Cím" />

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Text.Json.Serialization;
 
 namespace Konyvek
 {
@@ -34,6 +35,12 @@ namespace Konyvek
 
     public class Konyv
     {
+        [JsonIgnore]
+        public string SzerzokSzoveg => szerzok != null ? string.Join(", ", szerzok) : "";
+
+        [JsonIgnore]
+        public string KategoriakSzoveg => kategoriak != null ? string.Join(", ", kategoriak) : "";
+
         public string cim { get; set; }
         public string[] szerzok { get; set; }
         public Kiado kiado { get; set; }

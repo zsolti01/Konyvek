@@ -149,5 +149,13 @@ namespace Konyvek
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void dGrid_AutoGeneratingColumn(object sender, DataGridAutoGeneratingColumnEventArgs e)
+        {
+            if (e.PropertyName == "szerzok" || e.PropertyName == "kategoriak")
+            {
+                e.Cancel = true;
+            }
+        }
     }
 }
