@@ -40,11 +40,11 @@ namespace Konyvek
         public int oldalszam { get; set; }
         public string[] kategoriak { get; set; }
         public int ar { get; set; }
-        public string elkeszult { get; set; }
+        public bool elkeszult { get; set; }
 
         public Konyv() { }
 
-        public Konyv(string cim, string[] szerzok, Kiado kiado, int oldalszam, string[] kategoriak, int ar, string elkeszult)
+        public Konyv(string cim, string[] szerzok, Kiado kiado, int oldalszam, string[] kategoriak, int ar, bool elkeszult)
         {
             this.cim = cim;
             this.szerzok = szerzok;

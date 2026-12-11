@@ -44,7 +44,7 @@
             </ComboBox>
 
             <Button x:Name="btnAdd" Content="Hozzáadás" Height="30px" Width="110px" Click="btnAdd_Click"/>
-            <Button x:Name="btnUpdate" Content="Módosítás" Height="30px" Width="110px" Margin="20"/>
+            <Button x:Name="btnUpdate" Content="Módosítás" Height="30px" Width="110px" Margin="20" Click="btnUpdate_Click"/>
             <Button x:Name="btnDel" Content="Törlés" Height="30px" Width="110px" Click="btnDel_Click"/>
             <Button x:Name="btnExit" Content="Kilépés" Height="30px" Width="110px" Click="btnExit_Click" Margin="20"/>
         </StackPanel>
